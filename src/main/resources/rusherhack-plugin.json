@@ -1,0 +1,13 @@
+{
+  "Plugin-Class": "de.kybe.autoregear.AutoRegear",
+  "Name": "${project.plugin_name}",
+  "Version": "${project.plugin_version}",
+  "Description": "Auto Regear",
+  "URL": "",
+  "Authors": [
+    "2kybe3"
+  ],
+  "Minecraft-Versions": [
+    "${project.minecraft_version}"
+  ]
+}
